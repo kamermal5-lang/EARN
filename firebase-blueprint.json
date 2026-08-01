@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "public_stats": {
+      "title": "Public Reward Stats",
+      "description": "Global live statistics for the Cyber Rewards Terminal",
+      "type": "object",
+      "properties": {
+        "totalUnlocks": { "type": "number", "description": "Total number of reward unlocks initiated globally" },
+        "activeTerminals": { "type": "number", "description": "Current number of active security terminals" },
+        "lastUpdated": { "type": "string", "description": "ISO timestamp of last update" }
+      }
+    },
+    "public_logs": {
+      "title": "Public Cyber Activity Logs",
+      "description": "Real-time global cyber activity entries visible to all visitors",
+      "type": "object",
+      "properties": {
+        "timestamp": { "type": "string", "description": "Timestamp of the event" },
+        "level": { "type": "string", "description": "Log level (INFO, SECURE, WARN, SUCCESS)" },
+        "message": { "type": "string", "description": "Log message content" },
+        "tokenCode": { "type": "string", "description": "Token identifier" }
+      }
+    }
+  },
+  "firestore": {
+    "/stats/{statId}": {
+      "schema": "public_stats",
+      "description": "Global public statistics document"
+    },
+    "/public_logs/{logId}": {
+      "schema": "public_logs",
+      "description": "Live global activity stream"
+    }
+  }
+}

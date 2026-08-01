@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Rewards Terminal",
+  "description": "An advanced cyber-themed exclusive rewards portal with futuristic hacker-style animations and interactive security terminal aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
